@@ -1,0 +1,27 @@
+# Configuración de Control de Stock - EJEMPLO
+# Copia este archivo a config.properties y completa con tus valores
+
+# SendGrid API Key (obtener en https://sendgrid.com)
+# 1. Crea una cuenta gratuita en https://sendgrid.com
+# 2. Genera una API key en Settings > API Keys
+# 3. Verifica un email remitente en Settings > Sender Authentication
+sendgrid.api.key=SG.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# Email destinatario para alertas de stock bajo
+alert.email.recipient=tu_email@example.com
+
+# === CONFIGURACIÓN DEL REPORTE SEMANAL ===
+# Día de la semana para el reporte
+# Opciones: MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY
+# Ejemplo: SUNDAY = todos los domingos
+weekly.report.day.of.week=SUNDAY
+
+# Hora del día en que se envía el reporte (formato 24h)
+# Ejemplo: 8 = 8:00 AM
+weekly.report.hour=8
+
+# Minuto de la hora
+# Ejemplo: 0 = en punto, 30 = media hora
+weekly.report.minute=0
+
+
