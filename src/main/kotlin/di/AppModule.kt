@@ -1,15 +1,12 @@
 package di
 
 import org.koin.dsl.module
-import domain.repository.CategoryRepository
 import domain.repository.ProductRepository
 import domain.repository.MovementRepository
-import infrastructure.database.ExposedCategoryRepository
 import infrastructure.database.ExposedProductRepository
 import infrastructure.database.ExposedMovementRepository
 import application.usecase.product.*
 import application.usecase.movement.*
-import application.usecase.category.*
 import application.usecase.report.GenerateWeeklyReportUseCase
 import application.usecase.report.SendWeeklyReportUseCase
 import application.usecase.report.WeeklyReportNotificationService
@@ -22,7 +19,6 @@ import presentation.viewmodel.SettingsViewModel
 val appModule = module {
     single<ProductRepository> { ExposedProductRepository() }
     single<MovementRepository> { ExposedMovementRepository() }
-    single<CategoryRepository> { ExposedCategoryRepository() }
 
     single<WeeklyReportNotificationService> { SendGridNotificationService() }
 
@@ -43,10 +39,6 @@ val appModule = module {
     single { DeleteSaleMovementUseCase(get(), get()) }
     single { DeleteSaleOrderUseCase(get(), get()) }
     single { GetMovementHistoryUseCase(get()) }
-
-    single { GetAllCategoriesUseCase(get()) }
-    single { CreateCategoryUseCase(get()) }
-    single { DeleteCategoryUseCase(get()) }
 
     single { GenerateWeeklyReportUseCase(get(), get()) }
     single { SendWeeklyReportUseCase(get(), get()) }

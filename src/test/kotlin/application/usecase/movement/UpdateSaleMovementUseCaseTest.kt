@@ -25,7 +25,6 @@ class UpdateSaleMovementUseCaseTest {
             name = "Mouse",
             barcode = "779111",
             description = "Wireless",
-            category = null,
             price = 50.0,
             currentStock = 7,
             minimumStock = 1,
@@ -73,7 +72,6 @@ class UpdateSaleMovementUseCaseTest {
             name = "Mouse",
             barcode = "779111",
             description = "Wireless",
-            category = null,
             price = 50.0,
             currentStock = 7,
             minimumStock = 1,
@@ -98,4 +96,3 @@ class UpdateSaleMovementUseCaseTest {
         verify { movementRepository.deleteById(10) }
     }
 }
-

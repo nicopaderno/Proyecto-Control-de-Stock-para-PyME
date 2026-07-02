@@ -7,7 +7,6 @@ import io.mockk.every
 import io.mockk.mockk
 import io.mockk.verify
 import kotlin.test.Test
-import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
 
 class RegisterExitUseCaseTest {
@@ -21,7 +20,6 @@ class RegisterExitUseCaseTest {
             id = 1,
             name = "Mouse",
             description = "Wireless",
-            category = null,
             price = 50.0,
             currentStock = 10,
             minimumStock = 1,
@@ -43,7 +41,6 @@ class RegisterExitUseCaseTest {
             id = 1,
             name = "Mouse",
             description = "Wireless",
-            category = null,
             price = 50.0,
             currentStock = 2,
             minimumStock = 1,
@@ -68,4 +65,3 @@ class RegisterExitUseCaseTest {
         }
     }
 }
-

@@ -13,11 +13,9 @@ object DatabaseFactory {
 
         transaction {
             SchemaUtils.createMissingTablesAndColumns(
-                CategoriesTable,
                 ProductsTable,
                 StockMovementsTable,
             )
         }
     }
 }
-

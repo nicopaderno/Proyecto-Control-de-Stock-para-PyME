@@ -2,15 +2,10 @@ package infrastructure.database
 
 import org.jetbrains.exposed.dao.id.LongIdTable
 
-object CategoriesTable : LongIdTable("categories") {
-    val name = varchar("name", 255)
-}
-
 object ProductsTable : LongIdTable("products") {
     val name = varchar("name", 255)
     val barcode = varchar("barcode", 64).nullable()
     val description = text("description").default("")
-    val categoryId = long("category_id").nullable()
     val price = double("price")
     val currentStock = integer("current_stock")
     val minimumStock = integer("minimum_stock")

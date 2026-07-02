@@ -18,7 +18,6 @@ class CreateProductUseCaseTest {
         val product = Product(
             name = "Keyboard",
             description = "Mechanical",
-            category = null,
             price = 100.0,
             currentStock = 5,
             minimumStock = 2,
@@ -41,7 +40,6 @@ class CreateProductUseCaseTest {
         val product = Product(
             name = "Keyboard",
             description = "Mechanical",
-            category = null,
             price = 100.0,
             currentStock = 5,
             minimumStock = 2,
@@ -63,7 +61,6 @@ class CreateProductUseCaseTest {
             name = "Cable HDMI",
             barcode = "7791234567890",
             description = "2 meters",
-            category = null,
             price = 12.0,
             currentStock = 20,
             minimumStock = 5,
@@ -87,7 +84,6 @@ class CreateProductUseCaseTest {
             name = "Cable HDMI",
             barcode = "7791234567890",
             description = "2 meters",
-            category = null,
             price = 12.0,
             currentStock = 20,
             minimumStock = 5,
@@ -102,4 +98,3 @@ class CreateProductUseCaseTest {
         }
     }
 }
-

@@ -5,7 +5,6 @@ data class Product(
     val name: String,
     val barcode: String? = null,
     val description: String = "",
-    val category: Category? = null,
     val price: Double,
     val currentStock: Int,
     val minimumStock: Int,

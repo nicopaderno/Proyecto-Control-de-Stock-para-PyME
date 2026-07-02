@@ -19,7 +19,6 @@ class RegisterPurchaseOrderUseCaseTest {
             id = 7,
             name = "Monitor",
             description = "",
-            category = null,
             price = 250.0,
             currentStock = 10,
             minimumStock = 1,

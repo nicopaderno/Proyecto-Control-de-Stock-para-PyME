@@ -46,7 +46,6 @@ class UpdateSaleOrderUseCaseTest {
             name = "Keyboard",
             barcode = "7791",
             description = "",
-            category = null,
             price = 100.0,
             currentStock = 7,
             minimumStock = 1,
@@ -57,7 +56,6 @@ class UpdateSaleOrderUseCaseTest {
             name = "Mouse",
             barcode = "7792",
             description = "",
-            category = null,
             price = 50.0,
             currentStock = 9,
             minimumStock = 1,
@@ -122,7 +120,6 @@ class UpdateSaleOrderUseCaseTest {
             name = "Keyboard",
             barcode = "7791",
             description = "",
-            category = null,
             price = 100.0,
             currentStock = 7,
             minimumStock = 1,
@@ -133,7 +130,6 @@ class UpdateSaleOrderUseCaseTest {
             name = "Mouse",
             barcode = "7792",
             description = "",
-            category = null,
             price = 50.0,
             currentStock = 9,
             minimumStock = 1,
@@ -159,4 +155,3 @@ class UpdateSaleOrderUseCaseTest {
         verify { movementRepository.update(match { it.id == 11L && it.quantity == 4 && it.reason == "Cliente: Laura" }) }
     }
 }
-

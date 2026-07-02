@@ -21,7 +21,6 @@ class RegisterSaleOrderUseCaseTest {
             id = 1,
             name = "Keyboard",
             description = "",
-            category = null,
             price = 100.0,
             currentStock = 30,
             minimumStock = 2,
@@ -31,7 +30,6 @@ class RegisterSaleOrderUseCaseTest {
             id = 2,
             name = "Mouse",
             description = "",
-            category = null,
             price = 50.0,
             currentStock = 50,
             minimumStock = 3,
@@ -75,5 +73,3 @@ class RegisterSaleOrderUseCaseTest {
         }
     }
 }
-
-

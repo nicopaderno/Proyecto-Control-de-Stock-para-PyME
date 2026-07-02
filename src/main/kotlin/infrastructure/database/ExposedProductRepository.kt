@@ -1,6 +1,5 @@
 package infrastructure.database
 
-import domain.model.Category
 import domain.model.Product
 import domain.repository.ProductRepository
 import org.jetbrains.exposed.sql.ResultRow
@@ -38,7 +37,6 @@ class ExposedProductRepository : ProductRepository {
             it[name] = product.name
             it[barcode] = product.barcode?.trim()?.ifBlank { null }
             it[description] = product.description
-            it[categoryId] = product.category?.id
             it[price] = product.price
             it[currentStock] = product.currentStock
             it[minimumStock] = product.minimumStock
@@ -54,7 +52,6 @@ class ExposedProductRepository : ProductRepository {
                 row[name] = product.name
                 row[barcode] = product.barcode?.trim()?.ifBlank { null }
                 row[description] = product.description
-                row[categoryId] = product.category?.id
                 row[price] = product.price
                 row[currentStock] = product.currentStock
                 row[minimumStock] = product.minimumStock
@@ -80,7 +77,6 @@ class ExposedProductRepository : ProductRepository {
         name = this[ProductsTable.name],
         barcode = this[ProductsTable.barcode],
         description = this[ProductsTable.description],
-        category = null,
         price = this[ProductsTable.price],
         currentStock = this[ProductsTable.currentStock],
         minimumStock = this[ProductsTable.minimumStock],

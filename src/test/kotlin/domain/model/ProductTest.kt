@@ -10,7 +10,6 @@ class ProductTest {
         val product = Product(
             name = "Keyboard",
             description = "Mechanical keyboard",
-            category = null,
             price = 100.0,
             currentStock = -1,
             minimumStock = 1,
@@ -26,7 +25,6 @@ class ProductTest {
             Product(
                 name = "Mouse",
                 description = "Wireless mouse",
-                category = null,
                 price = 50.0,
                 currentStock = 10,
                 minimumStock = -1,
@@ -88,13 +86,9 @@ class ProductTest {
     private fun sampleProduct(currentStock: Int) = Product(
         name = "Product",
         description = "Description",
-        category = Category(name = "Category"),
         price = 10.0,
         currentStock = currentStock,
         minimumStock = 2,
         unit = "unit",
     )
 }
-
-
-
